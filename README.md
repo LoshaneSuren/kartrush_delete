@@ -1,0 +1,1 @@
+# kartrush_delete
